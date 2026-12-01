@@ -6,9 +6,9 @@ import "@fontsource/space-grotesk/700.css";
 import "@fontsource/archivo-black/400.css";
 import "./globals.css";
 export const metadata: Metadata = {
-  title: "N7GEEKS // ARCADE",
+  title: "CyphX Clubs Kickoff // Arcade",
   description:
-    "Pick a challenge. Own the board. Six playable challenges from N7Geeks: reaction, memory, aim, Color Clash, Number Rush and Rhythm Grid.",
+    "Kick off CyphX Clubs with six arcade challenges. Test your reflexes, memory, aim, focus, logic and rhythm. Leave your tag and climb the leaderboard.",
   robots: { index: true, follow: true },
 };
 export default function RootLayout({

@@ -27,10 +27,10 @@ export const games = {
     label: "REFLEX",
     jp: "反応",
     number: "01",
-    description: "Wait for blue. Beat your own reflexes.",
+    description: "Wait for purple. Beat your own reflexes.",
     duration: "~30 SEC",
     instruction:
-      "Five trials. Wait for blue, then hit SPACE or tap. An early tap costs the trial.",
+      "Five trials. Wait for purple, then hit SPACE or tap. An early tap costs the trial.",
     control: "SPACE / ENTER / TAP",
     symbol: "↯",
   },
@@ -90,7 +90,7 @@ export const games = {
     description: "Four lanes. Find the beat. Keep your streak.",
     duration: "~40 SEC",
     instruction:
-      "Hit each lane as its note crosses the blue line. Patterns accelerate and timing windows tighten. Use D F J K, keys 1–4 or tap. Visual timing works with sound off.",
+      "Hit each lane as its note crosses the purple line. Patterns accelerate and timing windows tighten. Use D F J K, keys 1–4 or tap. Visual timing works with sound off.",
     control: "D F J K / KEYS 1–4 / TAP",
     symbol: "♫",
   },
@@ -153,9 +153,10 @@ export interface GameSession {
   challenges?: import("./new-challenges").PublicChallenge[];
 }
 export const copy = {
-  title: "PICK A CHALLENGE.",
-  titleAccent: "OWN THE BOARD.",
-  tagline: "Six ways to show up. One chance to stand out.",
+  title: "NEW CHAPTER.",
+  titleAccent: "YOUR FIRST MOVE.",
+  tagline:
+    "Welcome to the CyphX Clubs kickoff. Six challenges. One shared start.",
   emptyBoard: "NO SCORES YET. BE THE FIRST.",
   tagTitle: "ENTER YOUR TAG",
   existingTitle: "TAG ALREADY ON THIS BOARD",

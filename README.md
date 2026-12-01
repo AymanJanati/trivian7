@@ -1,8 +1,8 @@
-# N7GEEKS // ARCADE
+# CYPHX CLUBS // ARCADE
 
-Six independent competitions, one full-stack Next.js application. Pick **REACTION.EXE**, **MEMORY.STACK**, **AIM//TRAINER**, **COLOR.CLASH**, **NUMBER.RUSH** or **RHYTHM.GRID**. Each game has its own nickname namespace, personal best and leaderboard. Ultra Score combines each player’s personal best in every game they have played.
+An arcade for the **CyphX Clubs Kickoff**. Six independent competitions, one full-stack Next.js application. Pick **REACTION.EXE**, **MEMORY.STACK**, **AIM//TRAINER**, **COLOR.CLASH**, **NUMBER.RUSH** or **RHYTHM.GRID**. Each game has its own nickname namespace, personal best and leaderboard. Ultra Score combines each player’s personal best in every game they have played.
 
-Built with Next.js App Router, React, TypeScript, Tailwind, original CSS/SVG graphics, the supplied N7Geeks logo, Drizzle and Neon PostgreSQL. All `/api` endpoints deploy alongside the UI in one Vercel project. Fonts are packaged locally; gameplay needs no external trivia, image or AI service.
+Built with Next.js App Router, React, TypeScript, Tailwind, original CSS/SVG graphics, the supplied CyphX Clubs logo, Drizzle and Neon PostgreSQL. All `/api` endpoints deploy alongside the UI in one Vercel project. Fonts are packaged locally; gameplay needs no external trivia, image or AI service.
 
 ## Run locally
 
@@ -138,7 +138,7 @@ Geek Check was retired on 2026-10-20; Color Clash, Number Rush and Rhythm Grid n
 - `src/app/api/[...path]/route.ts`: same-origin Next.js API routes.
 - `src/db/`: typed schema, Neon connection and transactional repository.
 - `scripts/prepare-build.mjs`: configuration validation and locked auto-migrations.
-- `public/n7geeks.svg`: supplied official artwork, unchanged.
+- `public/cyphx-clubs-logo.png`: supplied CyphX emblem, unchanged; used in the masthead and kickoff hero.
 
 API paths: `GET /api/health`, `GET /api/leaderboard?gameId=…`, `POST /api/nickname/check`, `/api/game/start`, `/api/game/question`, `/api/game/answer`, `/api/game/finish`, `/api/game/abandon`; organizer paths are `/api/admin/login`, `/logout`, `/board`, `/export`, `/delete` and `/reset`. Request bodies are validated with Zod. All access stays within this Next.js deployment.
 

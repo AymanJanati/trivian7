@@ -92,7 +92,7 @@ export default function Admin() {
     <main className="admin-shell">
       <div className="admin-top">
         <h1>
-          {ui.n7geeks3}
+          {ui.cyphxClubsControl}
           <span>{"//"}</span> {ui.control}
         </h1>
         <Link className="text-button" href="/">
@@ -122,7 +122,7 @@ export default function Admin() {
               onChange={(e) => setPassword(e.target.value)}
               required
             />
-            <button className="button blue" disabled={busy}>
+            <button className="button purple" disabled={busy}>
               {busy ? <Loader2 className="spin" size={18} /> : ui.signIn}
             </button>
           </form>

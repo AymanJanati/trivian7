@@ -232,7 +232,7 @@ async function handler(
         return new NextResponse(csv, {
           headers: {
             "Content-Type": "text/csv; charset=utf-8",
-            "Content-Disposition": `attachment; filename="n7geeks-${game}.csv"`,
+            "Content-Disposition": `attachment; filename="cyphx-clubs-${game}.csv"`,
             "Cache-Control": "no-store",
           },
         });

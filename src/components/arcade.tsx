@@ -167,7 +167,7 @@ function TagDialog({
         </span>
         <h2 id="tag-title">
           {exists ? copy.existingTitle : copy.tagTitle}
-          <span className="blue-text">_</span>
+          <span className="purple-text">_</span>
         </h2>
         {exists ? (
           <>
@@ -181,7 +181,7 @@ function TagDialog({
               {ui.friendlyCompetitionThisChoiceIsBasedOnTrust}
             </p>
             <button
-              className="button blue full"
+              className="button purple full"
               disabled={busy}
               onClick={() => void submit(true)}
             >
@@ -228,7 +228,11 @@ function TagDialog({
               {ui.label216CharactersMakeItYours} · Use the same tag in every
               game you play for Ultra Score. Tags are claimed on trust.
             </span>
-            <button className="button blue full" disabled={busy} type="submit">
+            <button
+              className="button purple full"
+              disabled={busy}
+              type="submit"
+            >
               {busy ? <Loader2 className="spin" /> : ui.letSPlay}
               <ArrowUpRight size={18} />
             </button>
@@ -482,8 +486,14 @@ export default function Arcade({
   return (
     <div className="site-shell">
       <header className="masthead">
-        <Link href="/" aria-label={ui.n7geeksArcadeHome} className="brand">
-          <img src="/n7geeks.svg" alt={ui.n7geeks} />
+        <Link href="/" aria-label={ui.cyphxClubsArcadeHome} className="brand">
+          <span className="brand-logo">
+            <img src="/cyphx-clubs-logo.png" alt="" width={40} height={40} />
+          </span>
+          <span className="brand-wordmark">
+            <b>CyphX</b>
+            <small>CLUBS</small>
+          </span>
           <span className="brand-divider" />
           <span>
             {ui.arcade}
@@ -510,7 +520,7 @@ export default function Arcade({
         </div>
         <div className="masthead-right">
           <span className="edition">
-            <i /> {ui.clubsWeekIntegrationEdition}
+            <i /> {ui.kickoffEdition}
           </span>
           <button
             className="icon-button sound-toggle"
@@ -533,8 +543,7 @@ export default function Arcade({
           <section className="hero">
             <div className="hero-copy">
               <div className="eyebrow">
-                <span className="little-star">✳</span>{" "}
-                {ui.theN7geeksChallengeIsOn}
+                <span className="little-star">✳</span> {ui.theCyphxKickoffIsOn}
               </div>
               <h1>
                 {copy.title}
@@ -553,26 +562,22 @@ export default function Arcade({
               <div className="orbit orbit-one" />
               <div className="orbit orbit-two" />
               <div className="art-cross">+</div>
-              <span className="art-top">{ui.n7gPlayerOne}</span>
-              <div className="hero-glasses">
-                <svg viewBox="0 0 260 100">
-                  <path d="M10 25L115 30L112 63Q110 94 53 86Q20 82 15 50ZM145 30L250 25L245 50Q240 82 207 86Q150 94 148 63Z" />
-                  <path
-                    className="glasses-bridge"
-                    d="M113 40Q130 28 147 40M3 22l20-8M237 14l20 8"
-                  />
-                  <path
-                    className="glasses-shine"
-                    d="M37 38l19 2M63 40l12 1M169 40l20-1"
-                  />
-                </svg>
+              <span className="art-top">{ui.cyphxPlayerOne}</span>
+              <div className="hero-emblem">
+                <img
+                  src="/cyphx-clubs-logo.png"
+                  alt=""
+                  width={513}
+                  height={487}
+                />
+                <span>KICKOFF / 01</span>
               </div>
               <span className="art-bottom">
                 {ui.staySharp}
                 <br />
                 <b>{ui.playLoud}</b>
               </span>
-              <div className="yellow-sticker">
+              <div className="kickoff-sticker">
                 {ui.noExtraLives}
                 <br />
                 <b>{ui.justGoodVibes}</b>
@@ -758,7 +763,7 @@ export default function Arcade({
                       <b>{copy.emptyBoard}</b>
                       <p>{ui.yourTagCouldBeRightHere}</p>
                       <button
-                        className="button blue"
+                        className="button purple"
                         onClick={() => setTag(selected)}
                       >
                         {ui.setTheFirstScore}
@@ -806,7 +811,7 @@ export default function Arcade({
           <section className="bottom-strip">
             <span className="stripe-label">{ui.builtForTheBooth}</span>
             <p>{ui.noSignupNoDownloadsJustYouAndTheChallenge}</p>
-            <span className="street-stamp">{ui.n7geeksEstToPlay}</span>
+            <span className="street-stamp">{ui.cyphxClubsKickoffStamp}</span>
           </section>
         </main>
       ) : (
@@ -861,7 +866,7 @@ export default function Arcade({
                     </label>
                   )}
                   <button
-                    className="button blue"
+                    className="button purple"
                     onClick={() => void save(collision ? rename : undefined)}
                     disabled={collision && !rename.trim()}
                   >
@@ -913,7 +918,7 @@ export default function Arcade({
                   <b>{result.best}</b>
                 </span>
               </div>
-              <button className="button blue" onClick={home}>
+              <button className="button purple" onClick={home}>
                 {copy.back}
                 <ArrowUpRight size={18} />
               </button>
@@ -927,8 +932,8 @@ export default function Arcade({
       )}
       <footer className="site-footer">
         <span>
-          © {new Date().getFullYear()} {ui.n7geeks2}
-          <span className="footer-blue">{"//"}</span> {ui.madeOfCuriosity}
+          © {new Date().getFullYear()} {ui.cyphxClubsFooter}
+          <span className="footer-purple">{"//"}</span> {ui.madeOfCuriosity}
         </span>
         <span>{ui.sixChallengesOneUltraLeader}</span>
         <a href="/admin">
@@ -962,7 +967,7 @@ function QuitDialog({
         <span className="eyebrow">{ui.endThisRun}</span>
         <h2>{ui.callItADay}</h2>
         <p>{ui.quittingEndsYourRunWithoutSubmittingAScoreTimed}</p>
-        <button className="button blue full" onClick={onCancel}>
+        <button className="button purple full" onClick={onCancel}>
           {ui.keepPlaying}
         </button>
         <button className="text-button full" onClick={onQuit}>

@@ -52,7 +52,7 @@ export function Reaction({ onFinish, muted }: Props) {
   const next = useCallback(() => {
     change("wait");
     setTrial(trials.current.length + 1);
-    setMessage(ui.waitForBlue);
+    setMessage(ui.waitForPurple);
     timers.current.push(
       setTimeout(
         () => {
@@ -320,7 +320,7 @@ export function Memory({ session, onFinish, muted }: Props) {
           <div className="large-symbol">▦</div>
           <h2>{ui.rememberRepeat}</h2>
           <p>{ui.thePatternGrowsCanYouKeepUp}</p>
-          <button className="button blue" onClick={begin}>
+          <button className="button purple" onClick={begin}>
             {ui.startSequence}
           </button>
         </div>
@@ -446,7 +446,7 @@ export function Aim({ onFinish, muted }: Props) {
             <h2>{ui.lockInHit20}</h2>
             <p>{ui.precisionIsGoodFastPrecisionIsBetter}</p>
             <button
-              className="button blue"
+              className="button purple"
               onClick={() => {
                 startAt.current = performance.now();
                 setStarted(true);
@@ -573,7 +573,7 @@ export function Trivia({ session, onFinish }: Props) {
         <h2>{ui.nerdCheck}</h2>
         <p>{ui.fiveTopicsFiveQuestionsTenSecondsEach}</p>
         <button
-          className="button blue"
+          className="button purple"
           onClick={() => {
             setStarted(true);
             void load();

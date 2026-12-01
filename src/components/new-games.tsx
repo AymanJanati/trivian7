@@ -118,11 +118,11 @@ export function NewGame({
         </h2>
         <p>
           {rhythm
-            ? "Follow the falling notes. Hit D F J K when they cross the blue line. Headphones optional."
+            ? "Follow the falling notes. Hit D F J K when they cross the purple line. Headphones optional."
             : "Choose with keys 1–4 or tap. Every round gets harder. Accuracy comes first."}
         </p>
         <button
-          className="button blue"
+          className="button purple"
           onClick={() => {
             state.current.start = performance.now();
             setRunning(true);
@@ -154,7 +154,7 @@ export function NewGame({
         <>
           <div
             className="rhythm-track"
-            aria-label="Falling notes; hit at the blue line"
+            aria-label="Falling notes; hit at the purple line"
           >
             {[0, 1, 2, 3].map((lane) => (
               <div className="rhythm-lane" key={lane}>
@@ -195,7 +195,7 @@ export function NewGame({
             ))}
           </div>
           <p className="rhythm-feedback" aria-live="off">
-            {feedback || "WATCH THE BLUE LINE"}
+            {feedback || "WATCH THE PURPLE LINE"}
           </p>
         </>
       ) : (
